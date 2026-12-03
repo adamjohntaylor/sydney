@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T05:19:58.958835+00:00",
-  "generated_at_sydney": "2026-12-03 15:19 UTC+10:00 (Sydney)",
+  "generated_at": "2026-12-03T05:20:32.124897+00:00",
+  "generated_at_sydney": "2026-12-03 15:20 UTC+10:00 (Sydney)",
   "sweep_provenance": "Refresh via local dashboard server (gmail + geocode + score).",
   "budget_ceiling": 2200000,
   "target_area": "Inner West incl. Drummoyne north of Victoria Rd (decision #15).",
   "counts": {
     "total": 132,
     "tier1_pass": 94,
-    "new": 13,
-    "price_changed": 4,
+    "new": 0,
+    "price_changed": 0,
     "sold": 0,
     "under_offer": 2,
     "withdrawn": 0
@@ -4293,9 +4293,9 @@
       "area_checked_on": "2026-10-16",
       "outgoings_checked_on": "2026-10-16",
       "prior_price_text": null,
-      "flag_sweeps": 1,
-      "change_flag": "PRICE_CHANGED",
-      "days_on_market": 52
+      "change_flag": "UNCHANGED",
+      "days_on_market": 52,
+      "flag_cleared_on": "2026-12-03"
     },
     {
       "address": "612/5 Joynton Avenue",
@@ -6950,11 +6950,11 @@
       "area_checked_on": "2026-10-24",
       "outgoings_checked_on": "2026-10-24",
       "prior_price_text": "$2,200,000",
-      "flag_sweeps": 1,
-      "change_flag": "PRICE_CHANGED",
+      "change_flag": "UNCHANGED",
       "days_on_market": 40,
       "lat": -33.907066,
-      "lon": 151.1698832
+      "lon": 151.1698832,
+      "flag_cleared_on": "2026-12-03"
     },
     {
       "address": "52 Talfourd Street",
@@ -8498,9 +8498,9 @@
       "area_checked_on": "2026-11-22",
       "outgoings_checked_on": "2026-11-22",
       "prior_price_text": "$830,000 - $870,000",
-      "flag_sweeps": 1,
-      "change_flag": "PRICE_CHANGED",
-      "days_on_market": 12
+      "change_flag": "UNCHANGED",
+      "days_on_market": 12,
+      "flag_cleared_on": "2026-12-03"
     },
     {
       "address": "168 Marrickville Road",
@@ -9631,11 +9631,11 @@
       "area_checked_on": "2026-11-22",
       "outgoings_checked_on": "2026-11-22",
       "prior_price_text": null,
-      "flag_sweeps": 1,
-      "change_flag": "PRICE_CHANGED",
+      "change_flag": "UNCHANGED",
       "days_on_market": 11,
       "lat": -33.8974998,
-      "lon": 151.1812344
+      "lon": 151.1812344,
+      "flag_cleared_on": "2026-12-03"
     },
     {
       "address": "21/451-457 New Canterbury Road",
@@ -9699,8 +9699,7 @@
       "warehouse_character": false,
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-03",
-      "change_flag": "NEW",
-      "flag_sweeps": 1,
+      "change_flag": "UNCHANGED",
       "status_checked_on": "2026-12-03",
       "land_m2": 85,
       "area_basis": "page data: land area",
@@ -9712,7 +9711,8 @@
       "cover_image": "https://bucket-api.domain.com.au/v1/bucket/image/2021366587_1_1_261130_055558-w8192-h5464",
       "image_basis": "og:image",
       "image_checked_on": "2026-12-03",
-      "resolved_url": "https://www.domain.com.au/21-451-457-new-canterbury-road-dulwich-hill-nsw-2203-2021366587"
+      "resolved_url": "https://www.domain.com.au/21-451-457-new-canterbury-road-dulwich-hill-nsw-2203-2021366587",
+      "flag_cleared_on": "2026-12-03"
     },
     {
       "address": "128 Moore Street",
@@ -9774,8 +9774,7 @@
       "warehouse_character": false,
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-03",
-      "change_flag": "NEW",
-      "flag_sweeps": 1,
+      "change_flag": "UNCHANGED",
       "status_checked_on": "2026-12-03",
       "land_m2": 180,
       "area_basis": "page data: land area",
@@ -9787,7 +9786,8 @@
       "cover_image": "https://bucket-api.domain.com.au/v1/bucket/image/2021362371_1_1_261127_031547-w1535-h1024",
       "image_basis": "og:image",
       "image_checked_on": "2026-12-03",
-      "resolved_url": "https://www.domain.com.au/128-moore-street-leichhardt-nsw-2040-2021362371"
+      "resolved_url": "https://www.domain.com.au/128-moore-street-leichhardt-nsw-2040-2021362371",
+      "flag_cleared_on": "2026-12-03"
     },
     {
       "address": "112 Annandale Street",
@@ -9849,8 +9849,7 @@
       "warehouse_character": false,
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-03",
-      "change_flag": "NEW",
-      "flag_sweeps": 1,
+      "change_flag": "UNCHANGED",
       "status_checked_on": "2026-12-03",
       "land_m2": 278,
       "area_basis": "page data: land area",
@@ -9862,7 +9861,8 @@
       "cover_image": "https://bucket-api.domain.com.au/v1/bucket/image/2021288011_1_1_261030_013919-w5040-h3360",
       "image_basis": "og:image",
       "image_checked_on": "2026-12-03",
-      "resolved_url": "https://www.domain.com.au/112-annandale-street-annandale-nsw-2038-2021288011"
+      "resolved_url": "https://www.domain.com.au/112-annandale-street-annandale-nsw-2038-2021288011",
+      "flag_cleared_on": "2026-12-03"
     },
     {
       "address": "154 Wells Street",
@@ -9924,8 +9924,7 @@
       "warehouse_character": false,
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-03",
-      "change_flag": "NEW",
-      "flag_sweeps": 1,
+      "change_flag": "UNCHANGED",
       "status_checked_on": "2026-12-03",
       "land_m2": 124,
       "area_basis": "page data: land area",
@@ -9937,7 +9936,8 @@
       "cover_image": "https://bucket-api.domain.com.au/v1/bucket/image/2021261271_2_1_261021_041155-w4134-h2756",
       "image_basis": "og:image",
       "image_checked_on": "2026-12-03",
-      "resolved_url": "https://www.domain.com.au/154-wells-street-newtown-nsw-2042-2021261271"
+      "resolved_url": "https://www.domain.com.au/154-wells-street-newtown-nsw-2042-2021261271",
+      "flag_cleared_on": "2026-12-03"
     },
     {
       "address": "16 ROSE VALLEY WAY",
@@ -9999,8 +9999,7 @@
       "warehouse_character": false,
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-03",
-      "change_flag": "NEW",
-      "flag_sweeps": 1,
+      "change_flag": "UNCHANGED",
       "status_checked_on": "2026-12-03",
       "beds": 2,
       "baths": 2,
@@ -10010,7 +10009,8 @@
       "cover_image": "https://bucket-api.domain.com.au/v1/bucket/image/2021371068_1_1_261202_015925-w2000-h1333",
       "image_basis": "og:image",
       "image_checked_on": "2026-12-03",
-      "resolved_url": "https://www.domain.com.au/219-16-rose-valley-way-zetland-nsw-2017-2021371068"
+      "resolved_url": "https://www.domain.com.au/219-16-rose-valley-way-zetland-nsw-2017-2021371068",
+      "flag_cleared_on": "2026-12-03"
     },
     {
       "address": "28/54-58 Johnston Street",
@@ -10073,8 +10073,7 @@
       "warehouse_character": false,
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-03",
-      "change_flag": "NEW",
-      "flag_sweeps": 1,
+      "change_flag": "UNCHANGED",
       "status_checked_on": "2026-12-03",
       "internal_m2": 63,
       "area_basis": "page data: building/floor area",
@@ -10086,7 +10085,8 @@
       "cover_image": "https://bucket-api.domain.com.au/v1/bucket/image/2021357201_1_1_261125_063340-w6048-h4032",
       "image_basis": "og:image",
       "image_checked_on": "2026-12-03",
-      "resolved_url": "https://www.domain.com.au/28-54-58-johnston-street-annandale-nsw-2038-2021357201"
+      "resolved_url": "https://www.domain.com.au/28-54-58-johnston-street-annandale-nsw-2038-2021357201",
+      "flag_cleared_on": "2026-12-03"
     },
     {
       "address": "46 Junior Street",
@@ -10148,8 +10148,7 @@
       "warehouse_character": false,
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-03",
-      "change_flag": "NEW",
-      "flag_sweeps": 1,
+      "change_flag": "UNCHANGED",
       "status_checked_on": "2026-12-03",
       "land_m2": 96,
       "area_basis": "page data: land area",
@@ -10161,7 +10160,8 @@
       "cover_image": "https://bucket-api.domain.com.au/v1/bucket/image/2021367771_1_1_261201_123328-w3264-h2166",
       "image_basis": "og:image",
       "image_checked_on": "2026-12-03",
-      "resolved_url": "https://www.domain.com.au/46-junior-street-leichhardt-nsw-2040-2021367771"
+      "resolved_url": "https://www.domain.com.au/46-junior-street-leichhardt-nsw-2040-2021367771",
+      "flag_cleared_on": "2026-12-03"
     },
     {
       "address": "134/69 Allen Street",
@@ -10218,8 +10218,7 @@
       "warehouse_character": false,
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-03",
-      "change_flag": "NEW",
-      "flag_sweeps": 1,
+      "change_flag": "UNCHANGED",
       "lat": -33.8787078,
       "lon": 151.1537527,
       "status_checked_on": "2026-12-03",
@@ -10233,7 +10232,8 @@
       "cover_image": "https://bucket-api.domain.com.au/v1/bucket/image/2021367537_1_1_261130_111727-w1536-h1024",
       "image_basis": "og:image",
       "image_checked_on": "2026-12-03",
-      "resolved_url": "https://www.domain.com.au/134-69-allen-street-leichhardt-nsw-2040-2021367537"
+      "resolved_url": "https://www.domain.com.au/134-69-allen-street-leichhardt-nsw-2040-2021367537",
+      "flag_cleared_on": "2026-12-03"
     },
     {
       "address": "6/589-591 New Canterbury Road",
@@ -10295,8 +10295,7 @@
       "warehouse_character": false,
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-03",
-      "change_flag": "NEW",
-      "flag_sweeps": 1,
+      "change_flag": "UNCHANGED",
       "lat": -33.905105,
       "lon": 151.1370503,
       "status_checked_on": "2026-12-03",
@@ -10310,7 +10309,8 @@
       "cover_image": "https://bucket-api.domain.com.au/v1/bucket/image/2021367510_1_1_261130_110754-w1024-h688",
       "image_basis": "og:image",
       "image_checked_on": "2026-12-03",
-      "resolved_url": "https://www.domain.com.au/6-589-591-new-canterbury-road-dulwich-hill-nsw-2203-2021367510"
+      "resolved_url": "https://www.domain.com.au/6-589-591-new-canterbury-road-dulwich-hill-nsw-2203-2021367510",
+      "flag_cleared_on": "2026-12-03"
     },
     {
       "address": "1a Gowrie Street",
@@ -10370,8 +10370,7 @@
       "warehouse_character": false,
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-03",
-      "change_flag": "NEW",
-      "flag_sweeps": 1,
+      "change_flag": "UNCHANGED",
       "lat": -33.8983503,
       "lon": 151.1815766,
       "status_checked_on": "2026-12-03",
@@ -10397,7 +10396,8 @@
       "cover_image": "https://bucket-api.domain.com.au/v1/bucket/image/2021370795_1_1_261202_125149-w900-h600",
       "image_basis": "og:image",
       "image_checked_on": "2026-12-03",
-      "resolved_url": "https://www.domain.com.au/2-1a-gowrie-street-newtown-nsw-2042-2021370795"
+      "resolved_url": "https://www.domain.com.au/2-1a-gowrie-street-newtown-nsw-2042-2021370795",
+      "flag_cleared_on": "2026-12-03"
     },
     {
       "address": "120 Corunna Road",
@@ -10534,8 +10534,7 @@
       "warehouse_character": false,
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-03",
-      "change_flag": "NEW",
-      "flag_sweeps": 1,
+      "change_flag": "UNCHANGED",
       "lat": -33.8945431,
       "lon": 151.1760648,
       "status_checked_on": "2026-12-03",
@@ -10549,7 +10548,8 @@
       "cover_image": "https://bucket-api.domain.com.au/v1/bucket/image/2021322646_1_1_261112_011923-w1536-h1024",
       "image_basis": "og:image",
       "image_checked_on": "2026-12-03",
-      "resolved_url": "https://www.domain.com.au/86-probert-street-newtown-nsw-2042-2021322646"
+      "resolved_url": "https://www.domain.com.au/86-probert-street-newtown-nsw-2042-2021322646",
+      "flag_cleared_on": "2026-12-03"
     },
     {
       "address": "43 Ralph Street",
@@ -10610,8 +10610,7 @@
       "warehouse_character": false,
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-03",
-      "change_flag": "NEW",
-      "flag_sweeps": 1,
+      "change_flag": "UNCHANGED",
       "status_checked_on": "2026-12-03",
       "internal_m2": 80,
       "area_basis": "page data: building/floor area",
@@ -10625,7 +10624,8 @@
       "image_checked_on": "2026-12-03",
       "resolved_url": "https://www.domain.com.au/43-ralph-street-alexandria-nsw-2015-2019511931",
       "lat": -33.918373,
-      "lon": 151.19877
+      "lon": 151.19877,
+      "flag_cleared_on": "2026-12-03"
     },
     {
       "address": "219/16 Rose Valley Way",
@@ -10685,8 +10685,7 @@
       "warehouse_character": false,
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-03",
-      "change_flag": "NEW",
-      "flag_sweeps": 1,
+      "change_flag": "UNCHANGED",
       "status_checked_on": "2026-12-03",
       "beds": 2,
       "baths": 2,
@@ -10698,7 +10697,8 @@
       "image_checked_on": "2026-12-03",
       "resolved_url": "https://www.domain.com.au/219-16-rose-valley-way-zetland-nsw-2017-2021371068",
       "lat": -33.9103208,
-      "lon": 151.2086827
+      "lon": 151.2086827,
+      "flag_cleared_on": "2026-12-03"
     }
   ]
 }
