@@ -1,7 +1,7 @@
 {
   "about": "Listings taken off the dashboard because a sweep found them sold or no longer listed. Archive + tombstones; never loaded by index.html. Restore one with: python scripts/sweep.py --restore \"<address or url>\"",
-  "updated_on": "2026-11-22",
-  "count": 347,
+  "updated_on": "2026-12-03",
+  "count": 348,
   "removed": [
     {
       "url": "https://www.domain.com.au/20-10-gow-street-balmain-nsw-2041-2020887935",
@@ -26873,6 +26873,92 @@
       "resolved_url": "https://www.domain.com.au/sale/sydney-nsw-2000/",
       "removed_on": "2026-11-22",
       "removed_as": "WITHDRAWN"
+    },
+    {
+      "address": "186C Victoria Road",
+      "suburb": "Marrickville",
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=186c+victoria+road+marrickville",
+      "source": "domain_search",
+      "price_guide_text": "$1,550,000",
+      "price_min": 1550000,
+      "price_max": 1550000,
+      "catchments": {
+        "transport": true,
+        "supermarket": true,
+        "pool": true,
+        "park": true,
+        "restaurants": true,
+        "nearest_m": {
+          "transport": 214,
+          "supermarket": 45,
+          "pool": 763,
+          "park": 106,
+          "restaurants": 85
+        },
+        "geocoded": true
+      },
+      "tier1": {
+        "budget": true,
+        "property_type": true,
+        "accessibility": null,
+        "bedrooms": false,
+        "floor_area": null,
+        "transport": true,
+        "supplies": true,
+        "location": true,
+        "zoning": "n/a",
+        "fails": [
+          "bedrooms"
+        ],
+        "unverified": [
+          "accessibility",
+          "floor_area"
+        ],
+        "pass": false
+      },
+      "tier2": {
+        "score": 41,
+        "leading": "pool within 1.5 km",
+        "components": {
+          "outlook": 3.0,
+          "living_area": 8.0,
+          "warehouse_character": 0,
+          "light_aspect": 3.3,
+          "pool": 9,
+          "parks": 9,
+          "restaurants": 9
+        },
+        "strata_penalty": 0.0,
+        "warehouse_character": false
+      },
+      "warehouse_character": false,
+      "first_seen": "2026-07-25",
+      "last_seen": "2026-11-22",
+      "beds": 1,
+      "baths": 1,
+      "parking": 1,
+      "change_flag": "SOLD",
+      "days_on_market": 68,
+      "lat": -33.909076,
+      "lon": 151.1640187,
+      "status_checked_on": "2026-12-03",
+      "resolved_url": "https://www.domain.com.au/223-186c-victoria-road-marrickville-nsw-2204-2021141642",
+      "land_m2": 112,
+      "area_basis": "page data: land area",
+      "property_type": "apartment / unit / flat",
+      "area_checked_on": "2026-10-12",
+      "outgoings_checked_on": "2026-10-12",
+      "image_cleared_on": "2026-10-24",
+      "image_cleared_note": "generic Domain share-card image recorded as cover; re-read listing page",
+      "cover_image": "https://rimh2.domainstatic.com.au/d6_6DPcAV9vLLFLtZl8nXgJodHc=/filters:format(png):quality(80):no_upscale()/2021121768_1_1_261002_030756-w4134-h2756",
+      "image_basis": "og:image (listing page, manual read 24 Oct 2026)",
+      "image_checked_on": "2026-10-24",
+      "departed_on": "2026-12-03",
+      "status_source": "sweep_check",
+      "status_basis": "chrome: Domain sold results list the address, sold 2026-10-02",
+      "sold_date": "2026-10-02",
+      "removed_on": "2026-12-03",
+      "removed_as": "SOLD"
     }
   ]
 }
