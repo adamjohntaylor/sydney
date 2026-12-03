@@ -1,7 +1,7 @@
 {
   "about": "Listings taken off the dashboard because a sweep found them sold or no longer listed. Archive + tombstones; never loaded by index.html. Restore one with: python scripts/sweep.py --restore \"<address or url>\"",
   "updated_on": "2026-12-03",
-  "count": 348,
+  "count": 351,
   "removed": [
     {
       "url": "https://www.domain.com.au/20-10-gow-street-balmain-nsw-2041-2020887935",
@@ -26959,6 +26959,247 @@
       "sold_date": "2026-10-02",
       "removed_on": "2026-12-03",
       "removed_as": "SOLD"
+    },
+    {
+      "address": "5/589-591 New Canterbury Road",
+      "suburb": "Dulwich Hill",
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=5%2F589-591+new+canterbury+road+dulwich+hill",
+      "source": "domain_search",
+      "price_guide_text": "$1,015,000",
+      "price_min": 1015000,
+      "price_max": 1015000,
+      "lat": -33.905105,
+      "lon": 151.1370503,
+      "catchments": {
+        "transport": true,
+        "supermarket": true,
+        "pool": true,
+        "park": true,
+        "restaurants": true,
+        "nearest_m": {
+          "transport": 112,
+          "supermarket": 374,
+          "pool": 746,
+          "park": 198,
+          "restaurants": 137
+        },
+        "geocoded": true
+      },
+      "tier1": {
+        "budget": true,
+        "property_type": true,
+        "accessibility": null,
+        "bedrooms": true,
+        "floor_area": null,
+        "transport": true,
+        "supplies": true,
+        "location": true,
+        "zoning": "n/a",
+        "fails": [],
+        "unverified": [
+          "accessibility",
+          "floor_area"
+        ],
+        "pass": true
+      },
+      "tier2": {
+        "score": 41,
+        "leading": "pool within 1.5 km",
+        "components": {
+          "outlook": 3.0,
+          "living_area": 8.0,
+          "warehouse_character": 0,
+          "light_aspect": 3.3,
+          "pool": 9,
+          "parks": 9,
+          "restaurants": 9
+        },
+        "strata_penalty": 0.0,
+        "warehouse_character": false
+      },
+      "warehouse_character": false,
+      "first_seen": "2026-10-12",
+      "last_seen": "2026-11-22",
+      "change_flag": "WITHDRAWN",
+      "status_checked_on": "2026-12-03",
+      "land_m2": 113,
+      "area_basis": "page data: land area",
+      "beds": 2,
+      "baths": 2,
+      "property_type": "apartment / unit / flat",
+      "area_checked_on": "2026-10-16",
+      "outgoings_checked_on": "2026-10-16",
+      "resolved_url": "https://www.domain.com.au/sale/sydney-nsw-2000/",
+      "flag_cleared_on": "2026-10-16",
+      "cover_image": "https://bucket-api.domain.com.au/v1/bucket/image/2021227873_1_1_261009_054144-w4134-h2756",
+      "image_basis": "og:image",
+      "image_checked_on": "2026-10-16",
+      "departed_on": "2026-12-03",
+      "status_source": "sweep_check",
+      "status_basis": "chrome: address no longer in Domain for-sale results; not in Domain sold results either",
+      "sold_url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=5%2f589-591+new+canterbury+road+dulwich+hill",
+      "removed_on": "2026-12-03",
+      "removed_as": "WITHDRAWN"
+    },
+    {
+      "address": "35 Alice Street",
+      "suburb": "Newtown",
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=35+alice+street+newtown",
+      "source": "domain_search",
+      "price_guide_text": "$1,150,000",
+      "price_min": 1150000,
+      "price_max": 1150000,
+      "lat": -33.9031667,
+      "lon": 151.1779528,
+      "catchments": {
+        "transport": true,
+        "supermarket": true,
+        "pool": true,
+        "park": true,
+        "restaurants": true,
+        "nearest_m": {
+          "transport": 51,
+          "supermarket": 126,
+          "pool": 726,
+          "park": 60,
+          "restaurants": 128
+        },
+        "geocoded": true
+      },
+      "tier1": {
+        "budget": true,
+        "property_type": true,
+        "accessibility": null,
+        "bedrooms": true,
+        "floor_area": null,
+        "transport": true,
+        "supplies": true,
+        "location": true,
+        "zoning": "n/a",
+        "fails": [],
+        "unverified": [
+          "accessibility",
+          "floor_area"
+        ],
+        "pass": true
+      },
+      "tier2": {
+        "score": 41,
+        "leading": "pool within 1.5 km",
+        "components": {
+          "outlook": 3.0,
+          "living_area": 8.0,
+          "warehouse_character": 0,
+          "light_aspect": 3.3,
+          "pool": 9,
+          "parks": 9,
+          "restaurants": 9
+        },
+        "strata_penalty": 0.0,
+        "warehouse_character": false
+      },
+      "warehouse_character": false,
+      "first_seen": "2026-10-12",
+      "last_seen": "2026-11-22",
+      "change_flag": "WITHDRAWN",
+      "status_checked_on": "2026-12-03",
+      "land_m2": 177,
+      "area_basis": "page data: land area",
+      "beds": 3,
+      "baths": 1,
+      "property_type": "house",
+      "area_checked_on": "2026-10-16",
+      "outgoings_checked_on": "2026-10-16",
+      "resolved_url": "https://www.domain.com.au/35-alice-street-newtown-nsw-2042-2016357605",
+      "flag_cleared_on": "2026-10-16",
+      "cover_image": "https://bucket-api.domain.com.au/v1/bucket/image/2021227669_1_1_261009_051351-w1920-h1280",
+      "image_basis": "og:image",
+      "image_checked_on": "2026-10-16",
+      "departed_on": "2026-12-03",
+      "status_source": "sweep_check",
+      "status_basis": "chrome: address no longer in Domain for-sale results; sold search shows only an older sale (2020-08-08, before first seen 2026-10-12)",
+      "removed_on": "2026-12-03",
+      "removed_as": "WITHDRAWN"
+    },
+    {
+      "address": "509/2 Defries Avenue",
+      "suburb": "Zetland",
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=509%2F2+defries+avenue+zetland",
+      "source": "domain_search",
+      "price_guide_text": "$1,800,000",
+      "price_min": 1800000,
+      "price_max": 1800000,
+      "catchments": {
+        "transport": true,
+        "supermarket": true,
+        "pool": true,
+        "park": true,
+        "restaurants": true,
+        "nearest_m": {
+          "transport": 149,
+          "supermarket": 22,
+          "pool": 309,
+          "park": 203,
+          "restaurants": 58
+        },
+        "geocoded": true
+      },
+      "tier1": {
+        "budget": true,
+        "property_type": true,
+        "accessibility": null,
+        "bedrooms": true,
+        "floor_area": true,
+        "transport": true,
+        "supplies": true,
+        "location": true,
+        "zoning": "n/a",
+        "fails": [],
+        "unverified": [
+          "accessibility"
+        ],
+        "pass": true
+      },
+      "tier2": {
+        "score": 46,
+        "leading": "living-area scale",
+        "components": {
+          "outlook": 3.0,
+          "living_area": 12.5,
+          "warehouse_character": 0,
+          "light_aspect": 3.3,
+          "pool": 9,
+          "parks": 9,
+          "restaurants": 9
+        },
+        "strata_penalty": 0.0,
+        "warehouse_character": false
+      },
+      "warehouse_character": false,
+      "first_seen": "2026-10-12",
+      "last_seen": "2026-11-22",
+      "change_flag": "WITHDRAWN",
+      "lat": -33.9050197,
+      "lon": 151.2130703,
+      "flag_cleared_on": "2026-10-16",
+      "status_checked_on": "2026-12-03",
+      "internal_m2": 105,
+      "area_basis": "page data: building/floor area",
+      "beds": 2,
+      "baths": 2,
+      "property_type": "apartment / unit / flat",
+      "area_checked_on": "2026-10-16",
+      "outgoings_checked_on": "2026-10-16",
+      "cover_image": "https://bucket-api.domain.com.au/v1/bucket/image/2021225569_1_1_261008_104753-w1920-h1280",
+      "image_basis": "og:image",
+      "image_checked_on": "2026-10-16",
+      "resolved_url": "https://www.domain.com.au/509-2-defries-avenue-zetland-nsw-2017-2013073135",
+      "departed_on": "2026-12-03",
+      "status_source": "sweep_check",
+      "status_basis": "chrome: address no longer in Domain for-sale results; sold search shows only an older sale (2016-09-27, before first seen 2026-10-12)",
+      "sold_url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=509%2f2+defries+avenue+zetland",
+      "removed_on": "2026-12-03",
+      "removed_as": "WITHDRAWN"
     }
   ]
 }
