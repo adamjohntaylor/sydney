@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T05:18:26.054992+00:00",
-  "generated_at_sydney": "2026-12-03 15:18 UTC+10:00 (Sydney)",
+  "generated_at": "2026-12-03T05:19:58.958835+00:00",
+  "generated_at_sydney": "2026-12-03 15:19 UTC+10:00 (Sydney)",
   "sweep_provenance": "Refresh via local dashboard server (gmail + geocode + score).",
   "budget_ceiling": 2200000,
   "target_area": "Inner West incl. Drummoyne north of Victoria Rd (decision #15).",
@@ -9,7 +9,7 @@
     "total": 132,
     "tier1_pass": 94,
     "new": 13,
-    "price_changed": 11,
+    "price_changed": 4,
     "sold": 0,
     "under_offer": 2,
     "withdrawn": 0
@@ -194,7 +194,7 @@
       "warehouse_character": false,
       "first_seen": "2026-06-22",
       "last_seen": "2026-12-03",
-      "change_flag": "PRICE_CHANGED",
+      "change_flag": "UNCHANGED",
       "url": "https://www.domain.com.au/11-70-wigram-road-glebe-nsw-2037-2020928696",
       "cover_image": "https://bucket-api.domain.com.au/v1/bucket/image/2020928696_1_1_260619_032942-w4600-h3067",
       "property_type": "apartment / unit / flat",
@@ -212,7 +212,7 @@
         "lift": null
       },
       "status_checked_on": "2026-12-03",
-      "flag_cleared_on": "2026-10-01",
+      "flag_cleared_on": "2026-12-03",
       "area_checked_on": "2026-12-03",
       "council_pq": 256.0,
       "water_pq": 213.0,
@@ -230,8 +230,7 @@
       "image_checked_on": "2026-12-03",
       "price_needs_verification": true,
       "price_verification_note": "Guide text and earlier numeric bounds disagreed by >35% (24 Oct 2026 audit); re-read the listing page",
-      "prior_price_text": "$975,000",
-      "flag_sweeps": 1
+      "prior_price_text": "$975,000"
     },
     {
       "address": "802/6 Paul Street",
@@ -290,7 +289,7 @@
       "warehouse_character": false,
       "first_seen": "2026-06-22",
       "last_seen": "2026-12-03",
-      "change_flag": "PRICE_CHANGED",
+      "change_flag": "UNCHANGED",
       "days_on_market": 0,
       "lat": -33.9082667,
       "lon": 151.2049662,
@@ -326,7 +325,7 @@
       "image_basis": "og:image",
       "image_checked_on": "2026-12-03",
       "prior_price_text": "$1.05m",
-      "flag_sweeps": 1
+      "flag_cleared_on": "2026-12-03"
     },
     {
       "address": "2H Wentworth Park Road",
@@ -474,7 +473,7 @@
       "warehouse_character": false,
       "first_seen": "2026-06-22",
       "last_seen": "2026-12-03",
-      "change_flag": "PRICE_CHANGED",
+      "change_flag": "UNCHANGED",
       "days_on_market": 1,
       "cover_image": "https://bucket-api.domain.com.au/v1/bucket/image/2016827031_1_1_260622_124345-w3240-h2160",
       "beds": 2,
@@ -515,7 +514,7 @@
       "image_basis": "og:image",
       "image_checked_on": "2026-12-03",
       "prior_price_text": "$1,170,000",
-      "flag_sweeps": 1
+      "flag_cleared_on": "2026-12-03"
     },
     {
       "url": "https://www.domain.com.au/208-1-9-pyrmont-bridge-road-pyrmont-nsw-2009-2020693826",
@@ -523,7 +522,7 @@
       "suburb": "Pyrmont",
       "first_seen": "2026-06-24",
       "last_seen": "2026-12-03",
-      "change_flag": "PRICE_CHANGED",
+      "change_flag": "UNCHANGED",
       "open_homes": [],
       "postcode": "2009",
       "cover_image": "https://bucket-api.domain.com.au/v1/bucket/image/2020693826_5_1_260319_012018-w6048-h4032",
@@ -592,7 +591,7 @@
       },
       "warehouse_character": false,
       "status_checked_on": "2026-12-03",
-      "flag_cleared_on": "2026-10-01",
+      "flag_cleared_on": "2026-12-03",
       "internal_m2": 86,
       "land_m2": 107,
       "area_basis": "page data: building/floor area; page data: land area",
@@ -602,8 +601,7 @@
       "outgoings_checked_on": "2026-12-03",
       "image_basis": "og:image",
       "image_checked_on": "2026-12-03",
-      "prior_price_text": "$1,100,000",
-      "flag_sweeps": 1
+      "prior_price_text": "$1,100,000"
     },
     {
       "url": "https://www.domain.com.au/509-1-wattle-crescent-pyrmont-nsw-2009-2020804907",
@@ -707,7 +705,7 @@
       "suburb": "Pyrmont",
       "first_seen": "2026-06-24",
       "last_seen": "2026-12-03",
-      "change_flag": "PRICE_CHANGED",
+      "change_flag": "UNCHANGED",
       "open_homes": [],
       "postcode": "2009",
       "cover_image": "https://bucket-api.domain.com.au/v1/bucket/image/2020910983_1_1_260611_094507-w1600-h1067",
@@ -772,7 +770,7 @@
       "status_checked_on": "2026-12-03",
       "price_min": 1200000,
       "price_max": 1200000,
-      "flag_cleared_on": "2026-10-01",
+      "flag_cleared_on": "2026-12-03",
       "status": "rejected",
       "note": "",
       "internal_m2": 78,
@@ -781,8 +779,7 @@
       "outgoings_checked_on": "2026-12-03",
       "image_basis": "og:image",
       "image_checked_on": "2026-12-03",
-      "prior_price_text": "$1.2175m",
-      "flag_sweeps": 1
+      "prior_price_text": "$1.2175m"
     },
     {
       "url": "https://www.realestate.com.au/property-apartment-nsw-pyrmont-151105324",
@@ -1194,7 +1191,7 @@
       "suburb": "Glebe",
       "first_seen": "2026-06-24",
       "last_seen": "2026-12-03",
-      "change_flag": "PRICE_CHANGED",
+      "change_flag": "UNCHANGED",
       "open_homes": [],
       "postcode": "2037",
       "cover_image": "https://i2.au.reastatic.net/800x600/7a0b887569bb72bed2661acf92d8c03bc60e4f5e36febb987c34d50e101aab69/image.jpg",
@@ -1271,7 +1268,7 @@
         "lift": null
       },
       "status_checked_on": "2026-12-03",
-      "flag_cleared_on": "2026-10-01",
+      "flag_cleared_on": "2026-12-03",
       "strata_pq": 2011.64,
       "council_pq": 308.2,
       "water_pq": 171.85,
@@ -1294,8 +1291,7 @@
       "price_max": 1739000,
       "price_repaired_on": "2026-10-24",
       "price_repair_note": "Sweep of 11 Oct / 29 Sep 2026 wrote a sub-$10k page figure (repayment/outgoings) over the guide; restored from snapshot / cleared",
-      "prior_price_text": "$1,750,000",
-      "flag_sweeps": 1
+      "prior_price_text": "$1,750,000"
     },
     {
       "url": "https://www.realestate.com.au/property-apartment-nsw-glebe-145098028",
@@ -1397,7 +1393,7 @@
       "suburb": "Pyrmont",
       "first_seen": "2026-06-24",
       "last_seen": "2026-12-03",
-      "change_flag": "PRICE_CHANGED",
+      "change_flag": "UNCHANGED",
       "open_homes": [],
       "postcode": "2009",
       "cover_image": "https://i2.au.reastatic.net/800x600/4024067b910ca73b9b261aedb385f16de59f7e5436ecddbae8d3bf7007203ff0/image.jpg",
@@ -1468,7 +1464,7 @@
       },
       "warehouse_character": false,
       "status_checked_on": "2026-12-03",
-      "flag_cleared_on": "2026-10-01",
+      "flag_cleared_on": "2026-12-03",
       "area_checked_on": "2026-12-03",
       "status": "",
       "note": "",
@@ -1479,8 +1475,7 @@
       "image_checked_on": "2026-12-03",
       "price_repaired_on": "2026-10-24",
       "price_repair_note": "Sweep of 11 Oct / 29 Sep 2026 wrote a sub-$10k page figure (repayment/outgoings) over the guide; restored from snapshot / cleared",
-      "prior_price_text": "$1,200,000",
-      "flag_sweeps": 1
+      "prior_price_text": "$1,200,000"
     },
     {
       "url": "https://www.realestate.com.au/property-apartment-nsw-balmain-150553964",
@@ -4298,7 +4293,7 @@
       "area_checked_on": "2026-10-16",
       "outgoings_checked_on": "2026-10-16",
       "prior_price_text": null,
-      "flag_sweeps": 0,
+      "flag_sweeps": 1,
       "change_flag": "PRICE_CHANGED",
       "days_on_market": 52
     },
@@ -6955,7 +6950,7 @@
       "area_checked_on": "2026-10-24",
       "outgoings_checked_on": "2026-10-24",
       "prior_price_text": "$2,200,000",
-      "flag_sweeps": 0,
+      "flag_sweeps": 1,
       "change_flag": "PRICE_CHANGED",
       "days_on_market": 40,
       "lat": -33.907066,
@@ -8503,7 +8498,7 @@
       "area_checked_on": "2026-11-22",
       "outgoings_checked_on": "2026-11-22",
       "prior_price_text": "$830,000 - $870,000",
-      "flag_sweeps": 0,
+      "flag_sweeps": 1,
       "change_flag": "PRICE_CHANGED",
       "days_on_market": 12
     },
@@ -9636,7 +9631,7 @@
       "area_checked_on": "2026-11-22",
       "outgoings_checked_on": "2026-11-22",
       "prior_price_text": null,
-      "flag_sweeps": 0,
+      "flag_sweeps": 1,
       "change_flag": "PRICE_CHANGED",
       "days_on_market": 11,
       "lat": -33.8974998,
@@ -9705,7 +9700,7 @@
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-03",
       "change_flag": "NEW",
-      "flag_sweeps": 0,
+      "flag_sweeps": 1,
       "status_checked_on": "2026-12-03",
       "land_m2": 85,
       "area_basis": "page data: land area",
@@ -9780,7 +9775,7 @@
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-03",
       "change_flag": "NEW",
-      "flag_sweeps": 0,
+      "flag_sweeps": 1,
       "status_checked_on": "2026-12-03",
       "land_m2": 180,
       "area_basis": "page data: land area",
@@ -9855,7 +9850,7 @@
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-03",
       "change_flag": "NEW",
-      "flag_sweeps": 0,
+      "flag_sweeps": 1,
       "status_checked_on": "2026-12-03",
       "land_m2": 278,
       "area_basis": "page data: land area",
@@ -9930,7 +9925,7 @@
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-03",
       "change_flag": "NEW",
-      "flag_sweeps": 0,
+      "flag_sweeps": 1,
       "status_checked_on": "2026-12-03",
       "land_m2": 124,
       "area_basis": "page data: land area",
@@ -10005,7 +10000,7 @@
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-03",
       "change_flag": "NEW",
-      "flag_sweeps": 0,
+      "flag_sweeps": 1,
       "status_checked_on": "2026-12-03",
       "beds": 2,
       "baths": 2,
@@ -10079,7 +10074,7 @@
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-03",
       "change_flag": "NEW",
-      "flag_sweeps": 0,
+      "flag_sweeps": 1,
       "status_checked_on": "2026-12-03",
       "internal_m2": 63,
       "area_basis": "page data: building/floor area",
@@ -10154,7 +10149,7 @@
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-03",
       "change_flag": "NEW",
-      "flag_sweeps": 0,
+      "flag_sweeps": 1,
       "status_checked_on": "2026-12-03",
       "land_m2": 96,
       "area_basis": "page data: land area",
@@ -10224,7 +10219,7 @@
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-03",
       "change_flag": "NEW",
-      "flag_sweeps": 0,
+      "flag_sweeps": 1,
       "lat": -33.8787078,
       "lon": 151.1537527,
       "status_checked_on": "2026-12-03",
@@ -10301,7 +10296,7 @@
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-03",
       "change_flag": "NEW",
-      "flag_sweeps": 0,
+      "flag_sweeps": 1,
       "lat": -33.905105,
       "lon": 151.1370503,
       "status_checked_on": "2026-12-03",
@@ -10376,7 +10371,7 @@
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-03",
       "change_flag": "NEW",
-      "flag_sweeps": 0,
+      "flag_sweeps": 1,
       "lat": -33.8983503,
       "lon": 151.1815766,
       "status_checked_on": "2026-12-03",
@@ -10463,7 +10458,6 @@
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-03",
       "change_flag": "UNDER_OFFER",
-      "flag_sweeps": 0,
       "lat": -33.8889378,
       "lon": 151.1643843,
       "status_checked_on": "2026-12-03",
@@ -10541,7 +10535,7 @@
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-03",
       "change_flag": "NEW",
-      "flag_sweeps": 0,
+      "flag_sweeps": 1,
       "lat": -33.8945431,
       "lon": 151.1760648,
       "status_checked_on": "2026-12-03",
@@ -10566,13 +10560,19 @@
       "price_min": 2049000,
       "price_max": 2049000,
       "catchments": {
-        "transport": null,
-        "supermarket": null,
-        "pool": null,
-        "park": null,
-        "restaurants": null,
-        "nearest_m": {},
-        "geocoded": false
+        "transport": true,
+        "supermarket": true,
+        "pool": true,
+        "park": true,
+        "restaurants": true,
+        "nearest_m": {
+          "transport": 66,
+          "supermarket": 107,
+          "pool": 1084,
+          "park": 490,
+          "restaurants": 92
+        },
+        "geocoded": true
       },
       "tier1": {
         "budget": true,
@@ -10580,31 +10580,29 @@
         "accessibility": null,
         "bedrooms": true,
         "floor_area": false,
-        "transport": null,
-        "supplies": null,
+        "transport": true,
+        "supplies": true,
         "location": true,
         "zoning": "n/a",
         "fails": [
           "floor_area"
         ],
         "unverified": [
-          "accessibility",
-          "transport",
-          "supplies"
+          "accessibility"
         ],
         "pass": false
       },
       "tier2": {
-        "score": 13,
-        "leading": "living-area scale",
+        "score": 40,
+        "leading": "pool within 1.5 km",
         "components": {
           "outlook": 3.0,
           "living_area": 7.0,
           "warehouse_character": 0,
           "light_aspect": 3.3,
-          "pool": 0,
-          "parks": 0,
-          "restaurants": 0
+          "pool": 9,
+          "parks": 9,
+          "restaurants": 9
         },
         "strata_penalty": 0.0,
         "warehouse_character": false
@@ -10613,7 +10611,7 @@
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-03",
       "change_flag": "NEW",
-      "flag_sweeps": 0,
+      "flag_sweeps": 1,
       "status_checked_on": "2026-12-03",
       "internal_m2": 80,
       "area_basis": "page data: building/floor area",
@@ -10625,7 +10623,9 @@
       "cover_image": "https://bucket-api.domain.com.au/v1/bucket/image/2019511931_2_1_260914_012825-w3600-h2400",
       "image_basis": "og:image",
       "image_checked_on": "2026-12-03",
-      "resolved_url": "https://www.domain.com.au/43-ralph-street-alexandria-nsw-2015-2019511931"
+      "resolved_url": "https://www.domain.com.au/43-ralph-street-alexandria-nsw-2015-2019511931",
+      "lat": -33.918373,
+      "lon": 151.19877
     },
     {
       "address": "219/16 Rose Valley Way",
@@ -10636,13 +10636,19 @@
       "price_min": 2150000,
       "price_max": 2250000,
       "catchments": {
-        "transport": null,
-        "supermarket": null,
-        "pool": null,
-        "park": null,
-        "restaurants": null,
-        "nearest_m": {},
-        "geocoded": false
+        "transport": true,
+        "supermarket": true,
+        "pool": true,
+        "park": true,
+        "restaurants": true,
+        "nearest_m": {
+          "transport": 171,
+          "supermarket": 250,
+          "pool": 172,
+          "park": 252,
+          "restaurants": 190
+        },
+        "geocoded": true
       },
       "tier1": {
         "budget": true,
@@ -10650,30 +10656,28 @@
         "accessibility": null,
         "bedrooms": true,
         "floor_area": null,
-        "transport": null,
-        "supplies": null,
+        "transport": true,
+        "supplies": true,
         "location": true,
         "zoning": "n/a",
         "fails": [],
         "unverified": [
           "accessibility",
-          "floor_area",
-          "transport",
-          "supplies"
+          "floor_area"
         ],
         "pass": true
       },
       "tier2": {
-        "score": 14,
-        "leading": "living-area scale",
+        "score": 41,
+        "leading": "pool within 1.5 km",
         "components": {
           "outlook": 3.0,
           "living_area": 8.0,
           "warehouse_character": 0,
           "light_aspect": 3.3,
-          "pool": 0,
-          "parks": 0,
-          "restaurants": 0
+          "pool": 9,
+          "parks": 9,
+          "restaurants": 9
         },
         "strata_penalty": 0.0,
         "warehouse_character": false
@@ -10682,7 +10686,7 @@
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-03",
       "change_flag": "NEW",
-      "flag_sweeps": 0,
+      "flag_sweeps": 1,
       "status_checked_on": "2026-12-03",
       "beds": 2,
       "baths": 2,
@@ -10692,7 +10696,9 @@
       "cover_image": "https://bucket-api.domain.com.au/v1/bucket/image/2021371068_1_1_261202_015925-w2000-h1333",
       "image_basis": "og:image",
       "image_checked_on": "2026-12-03",
-      "resolved_url": "https://www.domain.com.au/219-16-rose-valley-way-zetland-nsw-2017-2021371068"
+      "resolved_url": "https://www.domain.com.au/219-16-rose-valley-way-zetland-nsw-2017-2021371068",
+      "lat": -33.9103208,
+      "lon": 151.2086827
     }
   ]
 }
