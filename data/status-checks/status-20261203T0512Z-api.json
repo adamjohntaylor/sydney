@@ -1,0 +1,153 @@
+{
+  "generated_on": "2026-12-03",
+  "source": "/api/apply-status",
+  "checks": [
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=73+young+street+annandale",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "resolved_url": "https://www.domain.com.au/73-young-street-annandale-nsw-2038-2021304844",
+      "address": "73 Young Street",
+      "suburb": "Annandale"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=8%2F10+gow+street+balmain",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "final_url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=8%2f10+gow+street+balmain",
+      "resolved_url": "https://www.domain.com.au/8-10-gow-street-balmain-nsw-2041-2020655289",
+      "address": "8/10 Gow Street",
+      "suburb": "Balmain"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=86a+chelmsford+street+newtown",
+      "listing_status": "sold",
+      "status_basis": "chrome: Domain sold results list the address, sold 2026-11-27",
+      "resolved_url": "https://www.domain.com.au/86a-chelmsford-street-newtown-nsw-2042-2021172066",
+      "sold_date": "2026-11-27",
+      "address": "86A Chelmsford Street",
+      "suburb": "Newtown"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=404%2F1+missenden+road+camperdown",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address; listing page read for area: no report",
+      "final_url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=404%2f1+missenden+road+camperdown",
+      "resolved_url": "https://www.domain.com.au/404-1-missenden-road-camperdown-nsw-2050-2021342737",
+      "address": "404/1 Missenden Road",
+      "suburb": "Camperdown"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=5+mary+street+newtown",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "resolved_url": "https://www.domain.com.au/5-mary-street-newtown-nsw-2042-2021346384",
+      "address": "5 Mary Street",
+      "suburb": "Newtown"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=50+portman+street+zetland",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "resolved_url": "https://www.domain.com.au/50-portman-street-zetland-nsw-2017-2021346263",
+      "address": "50 Portman Street",
+      "suburb": "Zetland"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=18%2F80+victoria+road+marrickville",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "final_url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=18%2f80+victoria+road+marrickville",
+      "resolved_url": "https://www.domain.com.au/18-80-victoria-road-marrickville-nsw-2204-2021345773",
+      "address": "18/80 Victoria Road",
+      "suburb": "Marrickville"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=50+dickson+street+newtown",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "resolved_url": "https://www.domain.com.au/50-dickson-street-newtown-nsw-2042-2021345735",
+      "address": "50 Dickson Street",
+      "suburb": "Newtown"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=266+norton+street+leichhardt",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "resolved_url": "https://www.domain.com.au/266-norton-street-leichhardt-nsw-2040-2021345487",
+      "address": "266 Norton Street",
+      "suburb": "Leichhardt"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=5a+victoria+park+parade+zetland",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "resolved_url": "https://www.domain.com.au/98-5a-victoria-park-parade-zetland-nsw-2017-2020798837",
+      "address": "5a Victoria Park Parade",
+      "suburb": "Zetland"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=302%2F34+wentworth+street+glebe",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "final_url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=302%2f34+wentworth+street+glebe",
+      "resolved_url": "https://www.domain.com.au/302-34-wentworth-street-glebe-nsw-2037-2021345157",
+      "address": "302/34 Wentworth Street",
+      "suburb": "Glebe"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=15+perry+street+lilyfield",
+      "listing_status": "sold",
+      "status_basis": "chrome: Domain sold results list the address, sold 2026-11-21",
+      "resolved_url": "https://www.domain.com.au/15-perry-street-lilyfield-nsw-2040-2021321551",
+      "sold_date": "2026-11-21",
+      "address": "15 Perry Street",
+      "suburb": "Lilyfield"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=16+durham+street+stanmore",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "resolved_url": "https://www.domain.com.au/16-durham-street-stanmore-nsw-2048-2021321541",
+      "address": "16 Durham Street",
+      "suburb": "Stanmore"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=1308%2F20+gadigal+avenue+zetland",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "final_url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=1308%2f20+gadigal+avenue+zetland",
+      "resolved_url": "https://www.domain.com.au/1308-20-gadigal-avenue-zetland-nsw-2017-2018839466",
+      "address": "1308/20 Gadigal Avenue",
+      "suburb": "Zetland"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=11%2F40+arthur+street+balmain",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "final_url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=11%2f40+arthur+street+balmain",
+      "resolved_url": "https://www.domain.com.au/11-40-arthur-street-balmain-nsw-2041-2021345347",
+      "address": "11/40 Arthur Street",
+      "suburb": "Balmain"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=106%2F180+livingstone+road+marrickville",
+      "listing_status": "sold",
+      "status_basis": "chrome: Domain sold results list the address, sold 2026-11-24",
+      "final_url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=106%2f180+livingstone+road+marrickville",
+      "resolved_url": "https://www.domain.com.au/106-180-livingstone-road-marrickville-nsw-2204-2020603101",
+      "sold_date": "2026-11-24",
+      "address": "106/180 Livingstone Road",
+      "suburb": "Marrickville"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=39%2F1+linthorpe+street+newtown",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "final_url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=39%2f1+linthorpe+street+newtown",
+      "resolved_url": "https://www.domain.com.au/39-1-linthorpe-street-newtown-nsw-2042-2021313571",
+      "address": "39/1 Linthorpe Street",
+      "suburb": "Newtown"
+    }
+  ]
+}
