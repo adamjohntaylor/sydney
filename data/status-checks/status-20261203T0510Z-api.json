@@ -1,0 +1,181 @@
+{
+  "generated_on": "2026-12-03",
+  "source": "/api/apply-status",
+  "checks": [
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=172+denison+street+newtown",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "resolved_url": "https://www.domain.com.au/172-denison-street-newtown-nsw-2042-2021244046",
+      "address": "172 Denison Street",
+      "suburb": "Newtown"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=190+lilyfield+road+lilyfield",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "resolved_url": "https://www.domain.com.au/190-lilyfield-road-lilyfield-nsw-2040-2021242903",
+      "address": "190 Lilyfield Road",
+      "suburb": "Lilyfield"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=19%2F20-34+wyndham+street+alexandria",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "final_url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=19%2f20-34+wyndham+street+alexandria",
+      "resolved_url": "https://www.domain.com.au/19-20-34-wyndham-street-alexandria-nsw-2015-2021242865",
+      "address": "19/20-34 Wyndham Street",
+      "suburb": "Alexandria"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=16%2F520+new+canterbury+road+dulwich+hill",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "final_url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=16%2f520+new+canterbury+road+dulwich+hill",
+      "resolved_url": "https://www.domain.com.au/16-520-new-canterbury-road-dulwich-hill-nsw-2203-2021242495",
+      "address": "16/520 New Canterbury Road",
+      "suburb": "Dulwich Hill"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=14%2F252+wardell+road+marrickville",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "final_url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=14%2f252+wardell+road+marrickville",
+      "resolved_url": "https://www.domain.com.au/14-252-wardell-road-marrickville-nsw-2204-2021243085",
+      "address": "14/252 Wardell Road",
+      "suburb": "Marrickville"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=13%2F1-11+brodrick+street+camperdown",
+      "listing_status": "sold",
+      "status_basis": "chrome: Domain sold results list the address, sold 2026-11-25",
+      "final_url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=13%2f1-11+brodrick+street+camperdown",
+      "resolved_url": "https://www.domain.com.au/13-1-11-brodrick-street-camperdown-nsw-2050-2021059214",
+      "sold_date": "2026-11-25",
+      "address": "13/1-11 Brodrick Street",
+      "suburb": "Camperdown"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=538h%2F39+ralph+street+alexandria",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "final_url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=538h%2f39+ralph+street+alexandria",
+      "resolved_url": "https://www.domain.com.au/538h-39-ralph-street-alexandria-nsw-2015-2021263006",
+      "address": "538H/39 Ralph Street",
+      "suburb": "Alexandria"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=7%2F52+nelson+street+annandale",
+      "listing_status": "sold",
+      "status_basis": "chrome: Domain sold results list the address, sold 2026-11-19",
+      "final_url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=7%2f52+nelson+street+annandale",
+      "resolved_url": "https://www.domain.com.au/7-52-nelson-street-annandale-nsw-2038-2021262546",
+      "sold_date": "2026-11-19",
+      "address": "7/52 Nelson Street",
+      "suburb": "Annandale"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=14+waterloo+street+rozelle",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "resolved_url": "https://www.domain.com.au/14-waterloo-street-rozelle-nsw-2039-2021262476",
+      "address": "14 Waterloo Street",
+      "suburb": "Rozelle"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=23%2F753-769+new+canterbury+road+dulwich+hill",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "final_url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=23%2f753-769+new+canterbury+road+dulwich+hill",
+      "resolved_url": "https://www.domain.com.au/23-753-769-new-canterbury-road-dulwich-hill-nsw-2203-2021262276",
+      "address": "23/753-769 New Canterbury Road",
+      "suburb": "Dulwich Hill"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=22c%2F14+wolseley+street+drummoyne",
+      "listing_status": "sold",
+      "status_basis": "chrome: Domain sold results list the address, sold 2026-12-01",
+      "final_url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=22c%2f14+wolseley+street+drummoyne",
+      "resolved_url": "https://www.domain.com.au/22c-14-wolseley-street-drummoyne-nsw-2047-2021261462",
+      "sold_date": "2026-12-01",
+      "address": "22C/14 Wolseley Street",
+      "suburb": "Drummoyne"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=143+lilyfield+road+lilyfield",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "resolved_url": "https://www.domain.com.au/143-lilyfield-road-lilyfield-nsw-2040-2021210824",
+      "address": "143 Lilyfield Road",
+      "suburb": "Lilyfield"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=9%2F37+iredale+street+newtown",
+      "listing_status": "withdrawn",
+      "status_basis": "chrome: address no longer in Domain for-sale results; not in Domain sold results either",
+      "final_url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=9%2f37+iredale+street+newtown",
+      "resolved_url": "https://www.domain.com.au/sale/sydney-nsw-2000/",
+      "address": "9/37 Iredale Street",
+      "suburb": "Newtown"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=66%2F155+missenden+road+newtown",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "final_url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=66%2f155+missenden+road+newtown",
+      "resolved_url": "https://www.domain.com.au/66-155-missenden-road-newtown-nsw-2042-2021261549",
+      "address": "66/155 Missenden Road",
+      "suburb": "Newtown"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=10%2F9+trade+street+newtown",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "final_url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=10%2f9+trade+street+newtown",
+      "resolved_url": "https://www.domain.com.au/10-9-trade-street-newtown-nsw-2042-2021259319",
+      "address": "10/9 Trade Street",
+      "suburb": "Newtown"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=12+queen+street+marrickville",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "resolved_url": "https://www.domain.com.au/12-queen-street-marrickville-nsw-2204-2021267150",
+      "address": "12 Queen Street",
+      "suburb": "Marrickville"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=10+bourne+street+marrickville",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "resolved_url": "https://www.domain.com.au/10-bourne-street-marrickville-nsw-2204-2021267064",
+      "address": "10 Bourne Street",
+      "suburb": "Marrickville"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=52+talfourd+street+glebe",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "resolved_url": "https://www.domain.com.au/52-talfourd-street-glebe-nsw-2037-2021265834",
+      "address": "52 Talfourd Street",
+      "suburb": "Glebe"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=110%2F10+pyrmont+bridge+road+camperdown",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "final_url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=110%2f10+pyrmont+bridge+road+camperdown",
+      "resolved_url": "https://www.domain.com.au/110-10-pyrmont-bridge-road-camperdown-nsw-2050-2021265626",
+      "address": "110/10 Pyrmont Bridge Road",
+      "suburb": "Camperdown"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=421+king+street+newtown",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "resolved_url": "https://www.domain.com.au/421-king-street-newtown-nsw-2042-2021264322",
+      "address": "421 King Street",
+      "suburb": "Newtown"
+    }
+  ]
+}
