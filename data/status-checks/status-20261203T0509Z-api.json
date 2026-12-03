@@ -1,0 +1,177 @@
+{
+  "generated_on": "2026-12-03",
+  "source": "/api/apply-status",
+  "checks": [
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=905+south+dowling+street+zetland",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 7 for-sale result(s) for the address",
+      "resolved_url": "https://www.domain.com.au/905-south-dowling-st-zetland-nsw-2017-2021136391",
+      "address": "905 South Dowling Street",
+      "suburb": "Zetland"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=17%2F2-6+bridge+road+stanmore",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "final_url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=17%2f2-6+bridge+road+stanmore",
+      "resolved_url": "https://www.domain.com.au/17-2-6-bridge-road-stanmore-nsw-2048-2021236006",
+      "address": "17/2-6 Bridge Road",
+      "suburb": "Stanmore"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=2a+forsyth+street+glebe",
+      "listing_status": "sold",
+      "status_basis": "chrome: Domain sold results list the address, sold 2026-11-21",
+      "resolved_url": "https://www.domain.com.au/18-2a-forsyth-street-glebe-nsw-2037-2021234571",
+      "sold_date": "2026-11-21",
+      "address": "2A Forsyth Street",
+      "suburb": "Glebe"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=2b+defries+avenue+zetland",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "resolved_url": "https://www.domain.com.au/728-2b-defries-avenue-zetland-nsw-2017-2021183751",
+      "address": "2b Defries Avenue",
+      "suburb": "Zetland"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=11+westbourne+street+drummoyne",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "resolved_url": "https://www.domain.com.au/11-westbourne-street-drummoyne-nsw-2047-2021173241",
+      "address": "11 Westbourne Street",
+      "suburb": "Drummoyne"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=128%2F8+pony+race+street+zetland",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "final_url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=128%2f8+pony+race+street+zetland",
+      "resolved_url": "https://www.domain.com.au/128-8-pony-race-street-zetland-nsw-2017-2021047890",
+      "address": "128/8 Pony Race Street",
+      "suburb": "Zetland"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=2215%2F6+kingsborough+way+zetland",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "final_url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=2215%2f6+kingsborough+way+zetland",
+      "resolved_url": "https://www.domain.com.au/2215-6-kingsborough-way-zetland-nsw-2017-2021235214",
+      "address": "2215/6 Kingsborough Way",
+      "suburb": "Zetland"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=208%2F110+epsom+rd+zetland",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "final_url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=208%2f110+epsom+rd+zetland",
+      "resolved_url": "https://www.domain.com.au/208-110-epsom-rd-zetland-nsw-2017-2021013866",
+      "address": "208/110 Epsom Rd",
+      "suburb": "Zetland"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=108%2F5+regent+street+petersham",
+      "listing_status": "withdrawn",
+      "status_basis": "chrome: address no longer in Domain for-sale results; not in Domain sold results either",
+      "final_url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=108%2f5+regent+street+petersham",
+      "resolved_url": "https://www.domain.com.au/sale/sydney-nsw-2000/",
+      "address": "108/5 Regent Street",
+      "suburb": "Petersham"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=34+edward+street+marrickville",
+      "listing_status": "sold",
+      "status_basis": "chrome: Domain sold results list the address, sold 2026-11-26",
+      "resolved_url": "https://www.domain.com.au/34-edward-street-marrickville-nsw-2204-2021241118",
+      "sold_date": "2026-11-26",
+      "address": "34 Edward Street",
+      "suburb": "Marrickville"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=29%2F5-11+pyrmont+bridge+road+camperdown",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "final_url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=29%2f5-11+pyrmont+bridge+road+camperdown",
+      "resolved_url": "https://www.domain.com.au/29-5-11-pyrmont-bridge-road-camperdown-nsw-2050-2021220386",
+      "address": "29/5-11 Pyrmont Bridge Road",
+      "suburb": "Camperdown"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=1%2F11+ennis+street+balmain",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "final_url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=1%2f11+ennis+street+balmain",
+      "resolved_url": "https://www.domain.com.au/1-11-ennis-street-balmain-nsw-2041-2021239021",
+      "address": "1/11 Ennis Street",
+      "suburb": "Balmain"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=27+albany+road+stanmore",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "resolved_url": "https://www.domain.com.au/27-albany-road-stanmore-nsw-2048-2021240261",
+      "address": "27 Albany Road",
+      "suburb": "Stanmore"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=20+redmond+street+leichhardt",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "resolved_url": "https://www.domain.com.au/20-redmond-street-leichhardt-nsw-2040-2021240233",
+      "address": "20 Redmond Street",
+      "suburb": "Leichhardt"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=229+enmore+road+enmore",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "resolved_url": "https://www.domain.com.au/229-enmore-road-enmore-nsw-2042-2021238600",
+      "address": "229 Enmore Road",
+      "suburb": "Enmore"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=133%2F9+rose+valley+way+zetland",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "final_url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=133%2f9+rose+valley+way+zetland",
+      "resolved_url": "https://www.domain.com.au/133-9-rose-valley-way-zetland-nsw-2017-2021240219",
+      "address": "133/9 Rose Valley Way",
+      "suburb": "Zetland"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=225+lilyfield+road+lilyfield",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "resolved_url": "https://www.domain.com.au/225-lilyfield-road-lilyfield-nsw-2040-2021240337",
+      "address": "225 Lilyfield Road",
+      "suburb": "Lilyfield"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=52+rochford+street+erskineville",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "resolved_url": "https://www.domain.com.au/52-rochford-street-erskineville-nsw-2043-2021245803",
+      "address": "52 Rochford Street",
+      "suburb": "Erskineville"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=26+malcolm+street+erskineville",
+      "listing_status": "sold",
+      "status_basis": "chrome: Domain sold results list the address, sold 2026-11-28",
+      "resolved_url": "https://www.domain.com.au/26-malcolm-street-erskineville-nsw-2043-2021245275",
+      "sold_date": "2026-11-28",
+      "address": "26 Malcolm Street",
+      "suburb": "Erskineville"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=10+wilford+street+newtown",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "resolved_url": "https://www.domain.com.au/10-wilford-street-newtown-nsw-2042-2021244245",
+      "address": "10 Wilford Street",
+      "suburb": "Newtown"
+    }
+  ]
+}
