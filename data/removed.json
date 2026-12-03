@@ -1,7 +1,7 @@
 {
   "about": "Listings taken off the dashboard because a sweep found them sold or no longer listed. Archive + tombstones; never loaded by index.html. Restore one with: python scripts/sweep.py --restore \"<address or url>\"",
   "updated_on": "2026-12-03",
-  "count": 359,
+  "count": 361,
   "removed": [
     {
       "url": "https://www.domain.com.au/20-10-gow-street-balmain-nsw-2041-2020887935",
@@ -27923,6 +27923,166 @@
       "sold_url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=9%2f37+iredale+street+newtown",
       "removed_on": "2026-12-03",
       "removed_as": "WITHDRAWN"
+    },
+    {
+      "address": "71 Wells Street",
+      "suburb": "Newtown",
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=71+wells+street+newtown",
+      "source": "domain_search",
+      "lat": -33.9056906,
+      "lon": 151.1783865,
+      "catchments": {
+        "transport": true,
+        "supermarket": true,
+        "pool": true,
+        "park": true,
+        "restaurants": true,
+        "nearest_m": {
+          "transport": 230,
+          "supermarket": 219,
+          "pool": 758,
+          "park": 64,
+          "restaurants": 209
+        },
+        "geocoded": true
+      },
+      "tier1": {
+        "budget": null,
+        "property_type": true,
+        "accessibility": null,
+        "bedrooms": true,
+        "floor_area": null,
+        "transport": true,
+        "supplies": true,
+        "location": true,
+        "zoning": "n/a",
+        "fails": [],
+        "unverified": [
+          "budget",
+          "accessibility",
+          "floor_area"
+        ],
+        "pass": true
+      },
+      "tier2": {
+        "score": 41,
+        "leading": "pool within 1.5 km",
+        "components": {
+          "outlook": 3.0,
+          "living_area": 8.0,
+          "warehouse_character": 0,
+          "light_aspect": 3.3,
+          "pool": 9,
+          "parks": 9,
+          "restaurants": 9
+        },
+        "strata_penalty": 0.0,
+        "warehouse_character": false
+      },
+      "warehouse_character": false,
+      "first_seen": "2026-11-21",
+      "last_seen": "2026-11-22",
+      "change_flag": "SOLD",
+      "flag_cleared_on": "2026-11-22",
+      "status_checked_on": "2026-12-03",
+      "land_m2": 107,
+      "area_basis": "page data: land area",
+      "beds": 2,
+      "baths": 1,
+      "property_type": "house",
+      "area_checked_on": "2026-11-22",
+      "outgoings_checked_on": "2026-11-22",
+      "cover_image": "https://bucket-api.domain.com.au/v1/bucket/image/2021340010_1_1_261118_064657-w2048-h1365",
+      "image_basis": "og:image",
+      "image_checked_on": "2026-11-22",
+      "resolved_url": "https://www.domain.com.au/71-wells-street-newtown-nsw-2042-2021340010",
+      "departed_on": "2026-12-03",
+      "status_source": "sweep_check",
+      "status_basis": "chrome: Domain sold results list the address, sold 2026-11-27",
+      "sold_date": "2026-11-27",
+      "removed_on": "2026-12-03",
+      "removed_as": "SOLD"
+    },
+    {
+      "address": "45 Despointes Street",
+      "suburb": "Marrickville",
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=45+despointes+street+marrickville",
+      "source": "domain_search",
+      "price_guide_text": "$800,000 - $880,000",
+      "price_min": 800000,
+      "price_max": 880000,
+      "catchments": {
+        "transport": true,
+        "supermarket": true,
+        "pool": true,
+        "park": true,
+        "restaurants": true,
+        "nearest_m": {
+          "transport": 290,
+          "supermarket": 301,
+          "pool": 533,
+          "park": 114,
+          "restaurants": 186
+        },
+        "geocoded": true
+      },
+      "tier1": {
+        "budget": true,
+        "property_type": true,
+        "accessibility": null,
+        "bedrooms": true,
+        "floor_area": null,
+        "transport": true,
+        "supplies": true,
+        "location": true,
+        "zoning": "n/a",
+        "fails": [],
+        "unverified": [
+          "accessibility",
+          "floor_area"
+        ],
+        "pass": true
+      },
+      "tier2": {
+        "score": 41,
+        "leading": "pool within 1.5 km",
+        "components": {
+          "outlook": 3.0,
+          "living_area": 8.0,
+          "warehouse_character": 0,
+          "light_aspect": 3.3,
+          "pool": 9,
+          "parks": 9,
+          "restaurants": 9
+        },
+        "strata_penalty": 0.0,
+        "warehouse_character": false
+      },
+      "warehouse_character": false,
+      "first_seen": "2026-11-21",
+      "last_seen": "2026-11-22",
+      "change_flag": "SOLD",
+      "lat": -33.9081919,
+      "lon": 151.1570847,
+      "flag_cleared_on": "2026-11-22",
+      "status_checked_on": "2026-12-03",
+      "land_m2": 181,
+      "area_basis": "page data: land area",
+      "beds": 2,
+      "baths": 1,
+      "property_type": "house",
+      "area_checked_on": "2026-11-22",
+      "outgoings_checked_on": "2026-11-22",
+      "cover_image": "https://bucket-api.domain.com.au/v1/bucket/image/2021342394_1_1_261119_023812-w2560-h1708",
+      "image_basis": "og:image",
+      "image_checked_on": "2026-11-22",
+      "resolved_url": "https://www.domain.com.au/45-despointes-street-marrickville-nsw-2204-2021342394",
+      "departed_on": "2026-12-03",
+      "status_source": "sweep_check",
+      "status_basis": "chrome: Domain sold results list the address, sold 2026-12-03",
+      "sold_date": "2026-12-03",
+      "removed_on": "2026-12-03",
+      "removed_as": "SOLD"
     }
   ]
 }

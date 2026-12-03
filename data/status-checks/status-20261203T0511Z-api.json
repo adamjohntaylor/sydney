@@ -1,0 +1,178 @@
+{
+  "generated_on": "2026-12-03",
+  "source": "/api/apply-status",
+  "checks": [
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=33+illawarra+road+marrickville",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "resolved_url": "https://www.domain.com.au/33-illawarra-road-marrickville-nsw-2204-2021179060",
+      "address": "33 Illawarra Road",
+      "suburb": "Marrickville"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=106a%2F2+barr+street+camperdown",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "final_url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=106a%2f2+barr+street+camperdown",
+      "resolved_url": "https://www.domain.com.au/106a-2-barr-street-camperdown-nsw-2050-2021264245",
+      "address": "106A/2 Barr Street",
+      "suburb": "Camperdown"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=201%2F843+new+canterbury+road+dulwich+hill",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "final_url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=201%2f843+new+canterbury+road+dulwich+hill",
+      "resolved_url": "https://www.domain.com.au/201-843-new-canterbury-road-dulwich-hill-nsw-2203-2021270726",
+      "address": "201/843 New Canterbury Road",
+      "suburb": "Dulwich Hill"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=9%2F8-10+rayner+street+lilyfield",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "final_url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=9%2f8-10+rayner+street+lilyfield",
+      "resolved_url": "https://www.domain.com.au/9-8-10-rayner-street-lilyfield-nsw-2040-2021209032",
+      "address": "9/8-10 Rayner Street",
+      "suburb": "Lilyfield"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=10+bishopgate+street+camperdown",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "resolved_url": "https://www.domain.com.au/10-bishopgate-street-camperdown-nsw-2050-2021337182",
+      "address": "10 Bishopgate Street",
+      "suburb": "Camperdown"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=71+wells+street+newtown",
+      "listing_status": "sold",
+      "status_basis": "chrome: Domain sold results list the address, sold 2026-11-27",
+      "resolved_url": "https://www.domain.com.au/71-wells-street-newtown-nsw-2042-2021340010",
+      "sold_date": "2026-11-27",
+      "address": "71 Wells Street",
+      "suburb": "Newtown"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=9+victoria+street+erskineville",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "resolved_url": "https://www.domain.com.au/9-victoria-street-erskineville-nsw-2043-2021339491",
+      "address": "9 Victoria Street",
+      "suburb": "Erskineville"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=1906%2F8+kingsborough+way+zetland",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "final_url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=1906%2f8+kingsborough+way+zetland",
+      "resolved_url": "https://www.domain.com.au/1906-8-kingsborough-way-zetland-nsw-2017-2021339040",
+      "address": "1906/8 Kingsborough Way",
+      "suburb": "Zetland"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=108+lennox+street+newtown",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "resolved_url": "https://www.domain.com.au/108-lennox-street-newtown-nsw-2042-2021316036",
+      "address": "108 Lennox Street",
+      "suburb": "Newtown"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=33+briggs+street+camperdown",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "resolved_url": "https://www.domain.com.au/33-briggs-street-camperdown-nsw-2050-2021290759",
+      "address": "33 Briggs Street",
+      "suburb": "Camperdown"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=204%2F227+victoria+road+drummoyne",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "final_url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=204%2f227+victoria+road+drummoyne",
+      "resolved_url": "https://www.domain.com.au/204-227-victoria-road-drummoyne-nsw-2047-2021179666",
+      "address": "204/227 Victoria Road",
+      "suburb": "Drummoyne"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=207%2F52+alice+street+newtown",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "final_url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=207%2f52+alice+street+newtown",
+      "resolved_url": "https://www.domain.com.au/207-52-alice-street-newtown-nsw-2042-2021343589",
+      "address": "207/52 Alice Street",
+      "suburb": "Newtown"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=10%2F90+cambridge+street+stanmore",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "final_url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=10%2f90+cambridge+street+stanmore",
+      "resolved_url": "https://www.domain.com.au/10-90-cambridge-street-stanmore-nsw-2048-2021343554",
+      "address": "10/90 Cambridge Street",
+      "suburb": "Stanmore"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=528%2F10+grandstand+parade+zetland",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "final_url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=528%2f10+grandstand+parade+zetland",
+      "resolved_url": "https://www.domain.com.au/528-10-grandstand-parade-zetland-nsw-2017-2021343241",
+      "address": "528/10 Grandstand Parade",
+      "suburb": "Zetland"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=163+booth+street+annandale",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "resolved_url": "https://www.domain.com.au/163-booth-street-annandale-nsw-2038-2021342470",
+      "address": "163 Booth Street",
+      "suburb": "Annandale"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=45+despointes+street+marrickville",
+      "listing_status": "sold",
+      "status_basis": "chrome: Domain sold results list the address, sold 2026-12-03",
+      "resolved_url": "https://www.domain.com.au/45-despointes-street-marrickville-nsw-2204-2021342394",
+      "sold_date": "2026-12-03",
+      "address": "45 Despointes Street",
+      "suburb": "Marrickville"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=5%2F480+illawarra+road+marrickville",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "final_url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=5%2f480+illawarra+road+marrickville",
+      "resolved_url": "https://www.domain.com.au/5-480-illawarra-road-marrickville-nsw-2204-2021341428",
+      "address": "5/480 Illawarra Road",
+      "suburb": "Marrickville"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=21+rofe+street+leichhardt",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "resolved_url": "https://www.domain.com.au/21-rofe-street-leichhardt-nsw-2040-2021341135",
+      "address": "21 Rofe Street",
+      "suburb": "Leichhardt"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=136%2F8+fuse+street+zetland",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "final_url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=136%2f8+fuse+street+zetland",
+      "resolved_url": "https://www.domain.com.au/136-8-fuse-street-zetland-nsw-2017-2021340535",
+      "address": "136/8 Fuse Street",
+      "suburb": "Zetland"
+    },
+    {
+      "url": "https://www.domain.com.au/sale/?excludeunderoffer=1&street=168+marrickville+road+marrickville",
+      "listing_status": "on_market",
+      "status_basis": "chrome: 1 for-sale result(s) for the address",
+      "resolved_url": "https://www.domain.com.au/168-marrickville-road-marrickville-nsw-2204-2021334454",
+      "address": "168 Marrickville Road",
+      "suburb": "Marrickville"
+    }
+  ]
+}
