@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T05:20:32.124897+00:00",
-  "generated_at_sydney": "2026-12-03 15:20 UTC+10:00 (Sydney)",
+  "generated_at": "2026-12-03T05:29:31.341733+00:00",
+  "generated_at_sydney": "2026-12-03 15:29 UTC+10:00 (Sydney)",
   "sweep_provenance": "Refresh via local dashboard server (gmail + geocode + score).",
   "budget_ceiling": 2200000,
   "target_area": "Inner West incl. Drummoyne north of Victoria Rd (decision #15).",
